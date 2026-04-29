@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Scraper runtime data (generated locally — do not commit)
+scrape_items_cache.json
+scraper_state.json
+scrape_progress.json
+
+# Export output (your scraped data stays on your machine)
+output/*
+!output/.gitkeep
+*.xlsx
+*.csv
+
+# Secrets and local config
+.env
+.env.*
+*.pem
+credentials.json
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Probe / debug scripts
+_probe*.py

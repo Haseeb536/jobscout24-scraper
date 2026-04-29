@@ -1,0 +1,17 @@
+# JobScout24 search keyword (first non-comment line is used)
+# This defines WHICH jobs to scrape from JobScout24 search.
+# main_category / sub_category per job come from the job page itself (JSON-LD).
+#
+# Examples:
+#   IT
+#   healthcare
+#   sales
+#   marketing
+#   engineering
+#   finance
+#   hospitality
+#   construction
+#   software engineer
+#   nurse
+#
+IT
